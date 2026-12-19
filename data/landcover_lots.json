@@ -1,0 +1,42 @@
+[
+{
+"kind": "durian",
+"name": "Vườn sầu riêng Đức Duy (ĐT675, bờ hồ Plei Krông)",
+"src": "Google Maps: điểm \"Sầu riêng Đức Duy\"; vệ tinh 19z: tán tròn lớn, trồng theo bậc",
+"ring": [
+1797.0,
+4623.1,
+1860.1,
+4605.6,
+1944.3,
+4609.1,
+1979.4,
+4658.2,
+1979.4,
+4728.3,
+1944.3,
+4791.4,
+1888.2,
+4805.5,
+1825.1,
+4777.4,
+1797.0,
+4707.3
+]
+},
+{
+"kind": "nursery",
+"name": "Vườn ươm mắc ca ghép",
+"src": "Google Maps: điểm \"Vườn ươm Mắc Ca ghép\"; vệ tinh 19z: luống cây con",
+"ring": [
+1355.5,
+-261.9,
+1499.2,
+-265.4,
+1625.4,
+-2.5,
+1471.2,
+1.0
+]
+}
+]
